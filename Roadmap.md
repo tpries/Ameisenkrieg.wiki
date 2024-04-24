@@ -1,6 +1,4 @@
-### Welcome to the Ameisenkrieg wiki!
-
-Next steps:
+### Next steps:
 * recordings
 * hacking mechanic
 * glitch shader
